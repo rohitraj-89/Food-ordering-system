@@ -33,54 +33,21 @@ def Index(request):
 # =====================
 
 def TEAM(request):
-    team_members = [
+    team_member = [
         {
-            "id": "hariom",
-            "name": "Hariom Garg",
-            "gmail": "hariomgarg555@gmail.com",
+            "id": "Rohit",
+            "name": "Rohit",
+            "gmail": "rohitraj66295@gmail.com",
             "college_name": "L.N. Mishra College of Business Management",
             "session": "2023–2026",
             "section": "B",
-            "roll_number": "235068",
-            "linkedin": "https://www.linkedin.com/in/hariom-garg-886425411?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-            "instagram": None,
-        },
-        {
-            "id": "nishu",
-            "name": "Nishu Kumari",
-            "gmail": "021nishukumari@gmail.com",
-            "college_name": "L.N. Mishra College of Business Management",
-            "session": "2023–2026",
-            "section": "B",
-            "roll_number": "235105",
-            "linkedin": "https://www.linkedin.com/in/nishu-kumari-1a7217391?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-            "instagram": None,
-        },
-        {
-            "id": "smriti",
-            "name": "Smriti Rani",
-            "gmail": "smritirani257@gamil.com",
-            "college_name": "L.N. Mishra College of Business Management",
-            "session": "2023–2026",
-            "section": "B",
-            "roll_number": "235074",
-            "linkedin": "https://www.linkedin.com/in/smriti-rani-65b8133b7?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-            "instagram": None,
-        },
-        {
-            "id": "shalini",
-            "name": "Shalini Kumari",
-            "gmail": "sh09092005@gmail.com",
-            "college_name": "L.N. Mishra College of Business Management",
-            "session": "2023–2026",
-            "section": "B",
-            "roll_number": "235102",
-            "linkedin": "https://www.linkedin.com/in/shalini-kumari-368271394?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+            "roll_number": "235092",
+            "linkedin": "https://www.linkedin.com/in/rohit-raj-192706336/",
             "instagram": None,
         },
     ]
 
-    return render(request, "team.html", {"team_members": team_members})
+    return render(request, "team.html", {"team_members": team_member})
 
 
 
